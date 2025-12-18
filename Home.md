@@ -50,6 +50,6 @@ Solution: Ensure your FileZilla logs are set to "Verbose" or at least log the co
 Issue: Permission Denied  
 Solution: Ensure you are running PowerShell as Administrator. FileZilla logs are often protected by Windows NTFS permissions.  
   
-**Author: **Lukas Pavelka  
-**Contact: **lukas.pavelka@gmail.com  
-**License: **MIT  
+**Author:** Lukas Pavelka  
+**Contact:** lukas.pavelka@gmail.com  
+**License:** MIT  
